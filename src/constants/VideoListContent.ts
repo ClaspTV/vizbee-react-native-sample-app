@@ -9,7 +9,7 @@ export const videos: VideoItem[] = [
       "https://s3.amazonaws.com/vizbee/images/demoapp/elephants_dream.jpg",
     isLive: false,
     streamUrl:
-      "https://commondatastorage.googleapis.com/gtv-videos-bucket/CastVideos/hls/ElephantsDream.m3u8",
+      "https://d2zihajmogu5jn.cloudfront.net/elephantsdream/hls/ed_hd.m3u8",
   },
   {
     guid: "tears",
@@ -20,17 +20,25 @@ export const videos: VideoItem[] = [
       "https://s3.amazonaws.com/vizbee/images/demoapp/20732e42e9cec9dcf99dc305cb6615e3.jpg",
     isLive: false,
     streamUrl:
-      "https://commondatastorage.googleapis.com/gtv-videos-bucket/CastVideos/hls/TearsOfSteel.m3u8",
+      "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
   },
   {
     guid: "akamai-live-stream",
     title: "Akamai Live Stream",
-    subtitle:
-      "In 1947, John Nash arrives at Princeton University as a co-recipient, with Martin Hansen, of the Carnegie Scholarship for Mathematics",
+    subtitle: "Live stream subtitle",
     imageUrl:
-      "https://images.unsplash.com/photo-1604311795833-25e1d5c128c6?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=927&q=80",
+      "https://chiefit.me/wp-content/uploads/2018/04/Akamai-Logo835x396.jpg",
     isLive: true,
     streamUrl:
-      "https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8",
+      "https://ireplay.tv/test/blender.m3u8",
+  },
+  {
+    guid: "sintel",
+    title: "Sintel",
+    subtitle: "",
+    imageUrl: "https://s3.amazonaws.com/vizbee/images/demoapp/sintel.jpg",
+    isLive: false,
+    streamUrl:
+      "https://www.peach.themazzone.com/durian/movies/sintel-1280-surround.mp4",
   },
 ];
